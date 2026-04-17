@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">MyBrand</div>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="about" class="container">
+        <h1>Welcome, I am <span>[Chakradhar Bawadkar]</span></h1>
+        <p>I am a creative developer passionate about building digital experiences.</p>
+    </section>
+
+    <section id="skills" class="container">
+        <h2>My Technical Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card">HTML/CSS</div>
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">Git & GitHub</div>
+            <div class="skill-card">UI Design</div>
+        </div>
+    </section>
+
+    <section id="projects" class="container">
+        <h2>Recent Work</h2>
+        <div class="project-list">
+            <article class="project-card">
+                <h3>Task Manager App</h3>
+                <p>A web app to manage daily tasks using local storage.</p>
+            </article>
+            <article class="project-card">
+                <h3>Recipe Finder</h3>
+                <p>A JavaScript project that connects to a food API.</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="contact" class="container">
+        <h2>Feedback Form</h2>
+        <form id="feedbackForm">
+            <input type="text" id="userName" placeholder="Full Name" required>
+            <input type="email" id="userEmail" placeholder="Email Address" required>
+            <textarea id="userMessage" placeholder="How can I help you?" required></textarea>
+            <button type="submit">Send Feedback</button>
+        </form>
+
+        <p id="successMsg" class="hidden">Form submitted successfully!</p>
+
+        <div id="feedbackDisplay">
+            <h3>User Feedback List:</h3>
+            <ul id="feedbackList"></ul>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 [Chakradhar bawadkar]. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

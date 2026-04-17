@@ -1,0 +1,128 @@
+/* 1. Global Reset: Removes default browser spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Includes padding/border in element's total width */
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* 2. Body Styling: Setting the dark theme background */
+body {
+    background-color: #1a1a2e; /* Dark Blue/Black */
+    color: #ffffff; /* White text for readability */
+    line-height: 1.6;
+}
+
+/* 3. Header & Navigation (Using Flexbox) */
+header {
+    background-color: #16213e;
+    padding: 20px 10%;
+    position: sticky; /* Keeps header at top while scrolling */
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    display: flex; /* Aligns logo and menu in a row */
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    list-style: none; /* Removes bullet points */
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav ul li a {
+    color: #4db8ff; /* Light blue link color */
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s; /* Smooth hover effect */
+}
+
+nav ul li a:hover {
+    color: #fff; /* Changes color on hover */
+}
+
+/* 4. Layout Sections (Box Model: Padding & Margin) */
+.container {
+    padding: 60px 10%;
+    max-width: 1200px;
+    margin: 0 auto; /* Centers the content */
+}
+
+h2 {
+    color: #4db8ff;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+/* 5. Skills Section (Flexbox for Grid Layout) */
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap; /* Wraps items to next line if space is tight */
+    gap: 15px;
+}
+
+.skill-card {
+    background: #0f3460;
+    padding: 15px 30px;
+    border-radius: 5px;
+    border: 1px solid #4db8ff; /* Border as per box model */
+}
+
+/* 6. Projects Styling */
+.project-card {
+    background: #16213e;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-left: 5px solid #4db8ff; /* Visual accent */
+    border-radius: 8px;
+}
+
+/* 7. Feedback Form Styling */
+form {
+    display: flex;
+    flex-direction: column; /* Stacks inputs vertically */
+    max-width: 600px;
+}
+
+input, textarea {
+    margin-bottom: 15px; /* Spacing between fields */
+    padding: 12px;
+    border-radius: 4px;
+    border: none;
+    background: #0f3460;
+    color: white;
+}
+
+button {
+    padding: 12px;
+    background-color: #4db8ff;
+    color: #1a1a2e;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #3aa0e0;
+}
+
+/* Helper Class for JS */
+.hidden {
+    display: none;
+}
+
+/* 8. Footer */
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #16213e;
+    margin-top: 50px;
+}
